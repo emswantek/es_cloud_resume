@@ -1,0 +1,15 @@
+/*
+  Test overrides. Loaded AFTER ../styles/styles.css, so rules here win.
+  Put only the rules you're experimenting with here.
+  To promote: move the rules into styles/styles.css, then clear this file
+  (keep the .test-page-badge rule).
+*/
+
+/* Marks this as the test page; not part of the real site */
+.test-page-badge {
+    background-color: #ff9800;
+    color: #000;
+    font-weight: 500;
+}
+
+/* --- Experiments below this line --- */

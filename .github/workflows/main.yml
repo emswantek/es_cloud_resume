@@ -9,6 +9,7 @@ on:
          - 'cloudresweb/scripts/**'
          - 'cloudresweb/styles/**'
          - 'cloudresweb/images/**'
+         - 'cloudresweb/test/**'
 
 permissions:
   id-token: write
