@@ -82,11 +82,8 @@ a:visited {
     position: absolute;
 }
 
-.mdl-list__item-primary-content .mdl-list__item {
-    align-items: left;
-}
-
 #visitorBadge {
+    display: none;
     width: auto;
 }
 
@@ -108,10 +105,6 @@ a:visited {
 .mdl-card__title-text,
 .dark-mode .mdl-card__actions .action-button {
     color: var(--color-dark, #18181b);
-}
-
-.dark-mode .mdl-card__actions .action-button {
-    align-content: left;
 }
 
 .dark-mode .mdl-card__subtitle-text,
@@ -137,8 +130,4 @@ a:visited {
     width: auto;
     height: 40px;
     padding: 20px;
-}
-
-#visitorBadge {
-    display: none;
 }
