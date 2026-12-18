@@ -35,7 +35,7 @@ jobs:
       uses: azure/cli@v3
       with:
         inlineScript: |
-            az storage blob upload-batch --account-name escloudresumewebstorage --auth-mode login -d '$web' -s cloudresweb/. --overwrite
+            az storage blob upload-batch --account-name escloudresumewebstorage --auth-mode login -d '$web' -s cloudresweb/. --overwrite --content-cache-control "no-cache"
     # Disabled: the site is now served through Cloudflare straight from blob
     # storage, so the Azure CDN is no longer in the path. Delete this block once
     # the leftover CDN profile is removed from Azure.
